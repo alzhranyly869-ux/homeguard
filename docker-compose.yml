@@ -1,0 +1,15 @@
+services:
+  suricata_offline:
+    image: jasonish/suricata:latest
+    container_name: homeguard-suricata-offline
+    volumes:
+      - ./suricata/suricata.yaml:/etc/suricata/suricata.yaml:ro
+      - ./suricata/rules/local.rules:/var/lib/suricata/rules/local.rules:ro
+      - ./suricata/logs:/var/log/suricata
+      - ./samples:/pcap:ro
+    command: ["suricata",
+              "-c","/etc/suricata/suricata.yaml",
+              "-S","/var/lib/suricata/rules/local.rules",
+              "-r","/pcap/cam01.pcap",
+              "-l","/var/log/suricata",
+              "-k","none"]
