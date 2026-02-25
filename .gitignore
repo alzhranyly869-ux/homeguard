@@ -1,29 +1,22 @@
-# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Virtual envs
 .venv/
 ml/.venv/
 action-engine/.venv/
 
-# Logs / outputs
+suricata/logs/
 *.log
 *.jsonl
-suricata/logs/
-ml/ml_alerts.jsonl
 
-# Captures / samples
 samples/*.pcap
 samples/*.pcapng
 
-# Build
 build/
 dist/
 *.egg-info/
 
-# OS
 .DS_Store
 Thumbs.db

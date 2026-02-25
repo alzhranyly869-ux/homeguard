@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "homeguard"
 version = "0.1.0"
-description = "HomeGuard: Suricata EVE -> OCSVM anomaly alerts (alert-only) with dynamic target tracking"
+description = "HomeGuard: real-time Suricata EVE -> OCSVM anomaly alerts (alert-only)"
 requires-python = ">=3.9"
 dependencies = [
   "pandas==2.2.3",
