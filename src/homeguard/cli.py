@@ -408,12 +408,14 @@ def main():
     p_mon.set_defaults(func=cmd_monitor)
 
     args = parser.parse_args()
-    args.target_ip = args.target_ip.strip()
-    args.target_mac = args.target_mac.strip().lower()
-    args.iface = args.iface.strip()
 
-    if args.command == "monitor" and args.target_ip and args.target_mac:
-        raise SystemExit("Use either --target-ip OR --target-mac, not both.")
+    if args.command == "monitor":
+        args.target_ip = args.target_ip.strip()
+        args.target_mac = args.target_mac.strip().lower()
+        args.iface = args.iface.strip()
+
+        if args.target_ip and args.target_mac:
+            raise SystemExit("Use either --target-ip OR --target-mac, not both.")
 
     args.func(args)
 
