@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "homeguard"
-version = "0.1.0"
-description = "HomeGuard: real-time Suricata EVE -> OCSVM anomaly alerts (alert-only)"
+version = "0.2.0"
+description = "HomeGuard: Suricata-first hybrid IDS/IPS + ML tool for Raspberry Pi"
 requires-python = ">=3.9"
 dependencies = [
   "pandas==2.2.3",
